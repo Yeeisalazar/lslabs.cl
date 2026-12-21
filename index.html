@@ -277,12 +277,12 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
 <a href="mailto:contacto.lslabs@gmail.com" class="btn" style="text-decoration: none; border: 1.5px solid #3A3F47; color: #F5F6F3; padding: 15px 22px; border-radius: 12px; font-weight: 600; font-size: 16px">contacto.lslabs@gmail.com</a>
 </div>
 </div>
-<form id="form-cotizacion" action="https://formsubmit.co/contacto.lslabs@gmail.com" method="POST" style="flex: 1 1 420px; min-width: 0; background: #171A20; border: 1px solid #262A31; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<form id="form-cotizacion" action="https://api.web3forms.com/submit" method="POST" style="flex: 1 1 420px; min-width: 0; background: #171A20; border: 1px solid #262A31; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
 <h3 style="margin: 0; font-size: 22px">Pide tu cotización</h3>
-<input type="hidden" name="_subject" value="Nueva solicitud de cotización desde la web">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_captcha" value="false">
-<input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display: none">
+<input type="hidden" name="access_key" value="be714e73-be67-49f7-879c-22f5a1740a2a">
+<input type="hidden" name="subject" value="Nueva solicitud de cotización desde la web">
+<input type="hidden" name="from_name" value="Web LS Labs">
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display: none">
 <div style="display: flex; flex-wrap: wrap; gap: 14px">
 <label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #C9CDD3">Nombre<input type="text" name="Nombre" required placeholder="Tu nombre" style="height: 46px; box-sizing: border-box; padding: 0 14px; border-radius: 10px; border: 1px solid #2E333B; background: #0F1115; color: #F5F6F3; font-size: 15px; font-family: Inter, sans-serif"></label>
 <label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #C9CDD3">Empresa o rubro<input type="text" name="Empresa o rubro" placeholder="Ej: restaurante, taller" style="height: 46px; box-sizing: border-box; padding: 0 14px; border-radius: 10px; border: 1px solid #2E333B; background: #0F1115; color: #F5F6F3; font-size: 15px; font-family: Inter, sans-serif"></label>
@@ -304,7 +304,7 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
     boton.textContent = 'Enviando…';
     var ctrl = new AbortController();
     var limite = setTimeout(function () { ctrl.abort(); }, 15000);
-    fetch('https://formsubmit.co/ajax/contacto.lslabs@gmail.com', {
+    fetch('https://api.web3forms.com/submit', {
       method: 'POST',
       headers: { 'Accept': 'application/json' },
       body: new FormData(form),
@@ -312,7 +312,7 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
     })
       .then(function (r) { return r.json(); })
       .then(function (data) {
-        if (String(data.success) !== 'true') throw new Error(data.message || 'error');
+        if (!data.success) throw new Error(data.message || 'error');
         form.reset();
         estado.style.color = '#C8F560';
         estado.textContent = '¡Listo! Recibimos tu solicitud y te respondemos dentro de 1 día hábil.';

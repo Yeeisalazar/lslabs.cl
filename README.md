@@ -7,4 +7,4 @@ Sitio estático de LS Labs (HTML + CSS, sin dependencias).
 2. En *Settings → Domains* agrega el dominio.
 
 ## Pendientes
-- Formulario conectado a contacto.lslabs@gmail.com vía FormSubmit (requiere activar con el primer envío).
+- Formulario conectado a contacto.lslabs@gmail.com vía Web3Forms (clave de acceso en el formulario; se administra en web3forms.com).
