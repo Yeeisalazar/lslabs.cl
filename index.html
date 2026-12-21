@@ -273,22 +273,58 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
 <h2 style="margin: 0; font-size: 54px; line-height: 1.04; letter-spacing: -0.025em">Tú creces. <span style="color: #C8F560">Nosotros nos encargamos.</span></h2>
 <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #B4BAC2; max-width: 520px">Cuéntanos qué necesita tu empresa y te respondemos con una propuesta por escrito. La cotización no tiene costo.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px">
-<a href="#contacto" class="btn" style="text-decoration: none; background: #C8F560; color: #0F1115; padding: 16px 24px; border-radius: 12px; font-weight: 600; font-size: 16px">Escríbenos por WhatsApp</a>
-<a href="#contacto" class="btn" style="text-decoration: none; border: 1.5px solid #3A3F47; color: #F5F6F3; padding: 15px 22px; border-radius: 12px; font-weight: 600; font-size: 16px">[CORREO DE LS LABS]</a>
+<a href="https://wa.me/56935778264?text=Hola%20LS%20Labs%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener" class="btn" style="text-decoration: none; background: #C8F560; color: #0F1115; padding: 16px 24px; border-radius: 12px; font-weight: 600; font-size: 16px">Escríbenos por WhatsApp</a>
+<a href="mailto:contacto.lslabs@gmail.com" class="btn" style="text-decoration: none; border: 1.5px solid #3A3F47; color: #F5F6F3; padding: 15px 22px; border-radius: 12px; font-weight: 600; font-size: 16px">contacto.lslabs@gmail.com</a>
 </div>
 </div>
-<form style="flex: 1 1 420px; min-width: 0; background: #171A20; border: 1px solid #262A31; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<form id="form-cotizacion" action="https://formsubmit.co/contacto.lslabs@gmail.com" method="POST" style="flex: 1 1 420px; min-width: 0; background: #171A20; border: 1px solid #262A31; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
 <h3 style="margin: 0; font-size: 22px">Pide tu cotización</h3>
+<input type="hidden" name="_subject" value="Nueva solicitud de cotización desde la web">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display: none">
 <div style="display: flex; flex-wrap: wrap; gap: 14px">
-<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #C9CDD3">Nombre<input type="text" placeholder="Tu nombre" style="height: 46px; box-sizing: border-box; padding: 0 14px; border-radius: 10px; border: 1px solid #2E333B; background: #0F1115; color: #F5F6F3; font-size: 15px; font-family: Inter, sans-serif"></label>
-<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #C9CDD3">Empresa o rubro<input type="text" placeholder="Ej: restaurante, taller" style="height: 46px; box-sizing: border-box; padding: 0 14px; border-radius: 10px; border: 1px solid #2E333B; background: #0F1115; color: #F5F6F3; font-size: 15px; font-family: Inter, sans-serif"></label>
+<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #C9CDD3">Nombre<input type="text" name="Nombre" required placeholder="Tu nombre" style="height: 46px; box-sizing: border-box; padding: 0 14px; border-radius: 10px; border: 1px solid #2E333B; background: #0F1115; color: #F5F6F3; font-size: 15px; font-family: Inter, sans-serif"></label>
+<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #C9CDD3">Empresa o rubro<input type="text" name="Empresa o rubro" placeholder="Ej: restaurante, taller" style="height: 46px; box-sizing: border-box; padding: 0 14px; border-radius: 10px; border: 1px solid #2E333B; background: #0F1115; color: #F5F6F3; font-size: 15px; font-family: Inter, sans-serif"></label>
 </div>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #C9CDD3">WhatsApp o correo<input type="text" placeholder="+56 9 … o nombre@empresa.cl" style="height: 46px; box-sizing: border-box; padding: 0 14px; border-radius: 10px; border: 1px solid #2E333B; background: #0F1115; color: #F5F6F3; font-size: 15px; font-family: Inter, sans-serif"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #C9CDD3">¿Qué necesitas?<textarea rows="3" placeholder="Cuéntanos en pocas palabras qué quieres resolver" style="box-sizing: border-box; padding: 12px 14px; border-radius: 10px; border: 1px solid #2E333B; background: #0F1115; color: #F5F6F3; font-size: 15px; font-family: Inter, sans-serif; resize: vertical"></textarea></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #C9CDD3">Presupuesto aproximado<select style="height: 46px; box-sizing: border-box; padding: 0 12px; border-radius: 10px; border: 1px solid #2E333B; background: #0F1115; color: #F5F6F3; font-size: 15px; font-family: Inter, sans-serif"><option>Aún no lo sé</option><option>Menos de $300.000</option><option>$300.000 a $1.000.000</option><option>$1.000.000 a $3.000.000</option><option>Más de $3.000.000</option></select></label>
-<button type="button" class="btn" style="height: 50px; border: none; border-radius: 12px; background: #C8F560; color: #0F1115; font-weight: 600; font-size: 16px; font-family: Inter, sans-serif; cursor: pointer">Enviar solicitud</button>
-<p style="margin: 0; font-size: 13px; color: #8F96A0">Respondemos dentro de 1 día hábil.</p>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #C9CDD3">WhatsApp o correo<input type="text" name="Contacto" required placeholder="+56 9 … o nombre@empresa.cl" style="height: 46px; box-sizing: border-box; padding: 0 14px; border-radius: 10px; border: 1px solid #2E333B; background: #0F1115; color: #F5F6F3; font-size: 15px; font-family: Inter, sans-serif"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #C9CDD3">¿Qué necesitas?<textarea name="Mensaje" rows="3" required placeholder="Cuéntanos en pocas palabras qué quieres resolver" style="box-sizing: border-box; padding: 12px 14px; border-radius: 10px; border: 1px solid #2E333B; background: #0F1115; color: #F5F6F3; font-size: 15px; font-family: Inter, sans-serif; resize: vertical"></textarea></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #C9CDD3">Presupuesto aproximado<select name="Presupuesto" style="height: 46px; box-sizing: border-box; padding: 0 12px; border-radius: 10px; border: 1px solid #2E333B; background: #0F1115; color: #F5F6F3; font-size: 15px; font-family: Inter, sans-serif"><option>Aún no lo sé</option><option>Menos de $300.000</option><option>$300.000 a $1.000.000</option><option>$1.000.000 a $3.000.000</option><option>Más de $3.000.000</option></select></label>
+<button type="submit" class="btn" style="height: 50px; border: none; border-radius: 12px; background: #C8F560; color: #0F1115; font-weight: 600; font-size: 16px; font-family: Inter, sans-serif; cursor: pointer">Enviar solicitud</button>
+<p id="form-estado" style="margin: 0; font-size: 13px; color: #8F96A0" aria-live="polite">Respondemos dentro de 1 día hábil.</p>
 </form>
+<script>
+(function () {
+  var form = document.getElementById('form-cotizacion');
+  var estado = document.getElementById('form-estado');
+  var boton = form.querySelector('button[type="submit"]');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    boton.disabled = true;
+    boton.textContent = 'Enviando…';
+    fetch('https://formsubmit.co/ajax/contacto.lslabs@gmail.com', {
+      method: 'POST',
+      headers: { 'Accept': 'application/json' },
+      body: new FormData(form)
+    })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        if (String(data.success) !== 'true') throw new Error(data.message || 'error');
+        form.reset();
+        estado.style.color = '#C8F560';
+        estado.textContent = '¡Listo! Recibimos tu solicitud y te respondemos dentro de 1 día hábil.';
+      })
+      .catch(function () {
+        estado.style.color = '#FF8A7A';
+        estado.textContent = 'No pudimos enviar el formulario. Escríbenos a contacto.lslabs@gmail.com o por WhatsApp.';
+      })
+      .finally(function () {
+        boton.disabled = false;
+        boton.textContent = 'Enviar solicitud';
+      });
+  });
+})();
+</script>
 </div>
 </section>
 
