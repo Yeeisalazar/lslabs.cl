@@ -302,10 +302,13 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
     e.preventDefault();
     boton.disabled = true;
     boton.textContent = 'Enviando…';
+    var ctrl = new AbortController();
+    var limite = setTimeout(function () { ctrl.abort(); }, 15000);
     fetch('https://formsubmit.co/ajax/contacto.lslabs@gmail.com', {
       method: 'POST',
       headers: { 'Accept': 'application/json' },
-      body: new FormData(form)
+      body: new FormData(form),
+      signal: ctrl.signal
     })
       .then(function (r) { return r.json(); })
       .then(function (data) {
@@ -319,6 +322,7 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
         estado.textContent = 'No pudimos enviar el formulario. Escríbenos a contacto.lslabs@gmail.com o por WhatsApp.';
       })
       .finally(function () {
+        clearTimeout(limite);
         boton.disabled = false;
         boton.textContent = 'Enviar solicitud';
       });
